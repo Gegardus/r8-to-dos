@@ -9,6 +9,19 @@
  * Consider organizing styles into separate files for maintainability.
  */
 
+ * {
+    margin: 2;
+    padding: 0;
+    border: 0;
+    color: rgb(122, 5, 5);
+}
+
+ body {
+    background-color: antiquewhite;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+ }
+
 h1 {
     color: orchid;
 }
@@ -27,4 +40,16 @@ a {
 
 li {
     color: rebeccapurple;
+}
+
+@media (max-width: 600px) {
+  body {
+    background-color: rgb(165, 145, 165);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+ }
+
+ h1 {
+    color: purple;
+}
 }
